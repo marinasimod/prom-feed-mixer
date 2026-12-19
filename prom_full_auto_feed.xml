@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-18 23:12"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2026-12-19 02:53"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -7098,7 +7098,7 @@
       <offer id="DSN_9323" available="true">
         <price>383.63</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>38</quantity_in_stock>
+        <quantity_in_stock>37</quantity_in_stock>
         <name lang="ua">Pregnenolone 50mg - 60caps</name>
         <name lang="ru">Pregnenolone 50mg - 60caps</name>
         <vendorCode>DSN_100-97-1809545-20</vendorCode>
@@ -16450,7 +16450,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18371" available="true">
         <price>760.45</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>83</quantity_in_stock>
+        <quantity_in_stock>81</quantity_in_stock>
         <name lang="ua">Magnesium &amp; Potassium Aspartate - 120 vcaps</name>
         <name lang="ru">Magnesium &amp; Potassium Aspartate - 120 vcaps</name>
         <vendorCode>DSN_2022-10-0032</vendorCode>
@@ -35680,7 +35680,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26111" available="true">
         <price>429.48</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>72</quantity_in_stock>
         <name lang="ua">Pau D'Arco Bark 550mg - 100 vcaps</name>
         <name lang="ru">Pau D'Arco Bark 550mg - 100 vcaps</name>
         <vendorCode>DSN_2022-10-1780</vendorCode>
@@ -39119,7 +39119,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26717" available="true">
         <price>452.64</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>724</quantity_in_stock>
+        <quantity_in_stock>723</quantity_in_stock>
         <name lang="ua">Chromium Picolinate 500 mcg - 60 caps</name>
         <name lang="ru">Chromium Picolinate 500 mcg - 60 caps</name>
         <vendorCode>DSN_2023-10-2203</vendorCode>
@@ -39513,7 +39513,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26850" available="true">
         <price>434.93</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1033</quantity_in_stock>
+        <quantity_in_stock>1032</quantity_in_stock>
         <name lang="ua">Ultra-Mag Magnesium Complex - 60 tabs</name>
         <name lang="ru">Ultra-Mag Magnesium Complex - 60 tabs</name>
         <vendorCode>DSN_2023-10-2353</vendorCode>
@@ -47726,7 +47726,7 @@ FloraSport 20B &amp;mdash; это смесь четырех пробиотиче
       <offer id="DSN_28746" available="true">
         <price>554.33</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1583</quantity_in_stock>
+        <quantity_in_stock>1582</quantity_in_stock>
         <name lang="ua">Chelated Iron - 100 tabs</name>
         <name lang="ru">Chelated Iron - 100 tabs</name>
         <vendorCode>DSN_2023-10-3687</vendorCode>
@@ -52733,7 +52733,7 @@ Cococaramel не содержит добавленного сахара в со�
       <offer id="DSN_29586" available="true">
         <price>746.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>3793</quantity_in_stock>
+        <quantity_in_stock>3792</quantity_in_stock>
         <name lang="ua">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <name lang="ru">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <vendorCode>DSN_2023-10-4390</vendorCode>
