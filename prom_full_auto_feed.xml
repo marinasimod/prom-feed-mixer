@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-19 22:37"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2026-12-20 02:37"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -3512,7 +3512,7 @@
       <offer id="DSN_6344" available="true">
         <price>349.13</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>79</quantity_in_stock>
+        <quantity_in_stock>77</quantity_in_stock>
         <name lang="ua">Vitamin D-3 125mcg (5000 IU) Sunvite Mega Potency - 100 tabs</name>
         <name lang="ru">Vitamin D-3 125mcg (5000 IU) Sunvite Mega Potency - 100 tabs</name>
         <vendorCode>DSN_100-99-0283453-20</vendorCode>
@@ -4963,7 +4963,7 @@
       <offer id="DSN_8021" available="true">
         <price>276.03</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>133</quantity_in_stock>
+        <quantity_in_stock>132</quantity_in_stock>
         <name lang="ua">Vitamin C with Rose Hips 500 mg - 100 caps</name>
         <name lang="ru">Vitamin C with Rose Hips 500 mg - 100 caps</name>
         <vendorCode>DSN_100-82-2139339-20</vendorCode>
@@ -4992,7 +4992,7 @@
       <offer id="DSN_8023" available="true">
         <price>376.37</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>391</quantity_in_stock>
+        <quantity_in_stock>390</quantity_in_stock>
         <name lang="ua">Ultra 5-HTP 100 mg - 60 caps</name>
         <name lang="ru">Ultra 5-HTP 100 mg - 60 caps</name>
         <vendorCode>DSN_100-61-7666951-20</vendorCode>
@@ -5804,7 +5804,7 @@
       <offer id="DSN_8943" available="true">
         <price>328.24</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>429</quantity_in_stock>
+        <quantity_in_stock>428</quantity_in_stock>
         <name lang="ua">Albion Zinc 30 mg - 90 cap</name>
         <name lang="ru">Albion Zinc 30 mg - 90 cap</name>
         <vendorCode>DSN_100-70-1369590-20</vendorCode>
@@ -6090,7 +6090,7 @@
       <offer id="DSN_9033" available="true">
         <price>401.34</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>152</quantity_in_stock>
+        <quantity_in_stock>151</quantity_in_stock>
         <name lang="ua">Kelp Iodine Source 225 mcg - 250 Tabs Per Bottle</name>
         <name lang="ru">Kelp Iodine Source 225 mcg - 250 Tabs Per Bottle</name>
         <vendorCode>DSN_100-70-7269499-20</vendorCode>
@@ -7372,7 +7372,7 @@
       <offer id="DSN_9558" available="true">
         <price>166.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1870</quantity_in_stock>
+        <quantity_in_stock>1868</quantity_in_stock>
         <name lang="ua">Triple Magnesium Complex 400mg - 30caps</name>
         <name lang="ru">Triple Magnesium Complex 400mg - 30caps</name>
         <vendorCode>DSN_100-99-6035872-20</vendorCode>
@@ -11974,7 +11974,7 @@
       <offer id="DSN_13334" available="true">
         <price>231.99</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>181</quantity_in_stock>
+        <quantity_in_stock>180</quantity_in_stock>
         <name lang="ua">CoQ10 10mg - 100caps</name>
         <name lang="ru">CoQ10 10mg - 100caps</name>
         <vendorCode>DSN_100-71-9715688-20</vendorCode>
@@ -12084,7 +12084,7 @@
       <offer id="DSN_13340" available="true">
         <price>407.24</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1071</quantity_in_stock>
+        <quantity_in_stock>1070</quantity_in_stock>
         <name lang="ua">Triple Magnesium complex - 100caps</name>
         <name lang="ru">Triple Magnesium complex - 100caps</name>
         <vendorCode>DSN_100-64-0992292-20</vendorCode>
@@ -15650,7 +15650,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18332" available="true">
         <price>887.12</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>181</quantity_in_stock>
+        <quantity_in_stock>180</quantity_in_stock>
         <name lang="ua">MEGA D-3 &amp; MK-7 - 60 vcaps</name>
         <name lang="ru">MEGA D-3 &amp; MK-7 - 60 vcaps</name>
         <vendorCode>DSN_2022-09-1193</vendorCode>
@@ -17502,7 +17502,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18423" available="true">
         <price>345.49</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>2296</quantity_in_stock>
+        <quantity_in_stock>2295</quantity_in_stock>
         <name lang="ua">Spirulina 500 mg - 100 tabs</name>
         <name lang="ru">Spirulina 500 mg - 100 tabs</name>
         <vendorCode>DSN_2022-10-0083</vendorCode>
@@ -20810,7 +20810,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22099" available="true">
         <price>331.42</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>141</quantity_in_stock>
+        <quantity_in_stock>140</quantity_in_stock>
         <name lang="ua">Artichoke Extract Standardized 250 mg - 60caps</name>
         <name lang="ru">Artichoke Extract Standardized 250 mg - 60caps</name>
         <vendorCode>DSN_2022-10-0423</vendorCode>
@@ -24929,7 +24929,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23551" available="true">
         <price>803.58</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>794</quantity_in_stock>
+        <quantity_in_stock>793</quantity_in_stock>
         <name lang="ua">Vitamin D-3 &amp; K-2 - 60 vcaps</name>
         <name lang="ru">Vitamin D-3 &amp; K-2 - 60 vcaps</name>
         <vendorCode>DSN_2022-10-1035</vendorCode>
@@ -26214,7 +26214,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_24142" available="true">
         <price>657.39</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>755</quantity_in_stock>
+        <quantity_in_stock>754</quantity_in_stock>
         <name lang="ua">Magnesium Citrate - 120 caps</name>
         <name lang="ru">Magnesium Citrate - 120 caps</name>
         <vendorCode>DSN_100-34-7892041-20</vendorCode>
@@ -40407,7 +40407,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26904" available="true">
         <price>1022.86</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <name lang="ua">Berberine with Oregon Grape - 60 vcaps</name>
         <name lang="ru">Berberine with Oregon Grape - 60 vcaps</name>
         <vendorCode>DSN_2023-10-2408</vendorCode>
@@ -41730,7 +41730,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_27324" available="true">
         <price>469.44</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>190</quantity_in_stock>
+        <quantity_in_stock>189</quantity_in_stock>
         <name lang="ua">Magnesium Chelate Complex 100mg - 100 tabs</name>
         <name lang="ru">Magnesium Chelate Complex 100mg - 100 tabs</name>
         <vendorCode>DSN_2023-10-2680</vendorCode>
@@ -44930,7 +44930,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_28128" available="true">
         <price>462.63</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>498</quantity_in_stock>
+        <quantity_in_stock>495</quantity_in_stock>
         <name lang="ua">Ultra-Mag - 90 vcaps</name>
         <name lang="ru">Ultra-Mag - 90 vcaps</name>
         <vendorCode>DSN_2023-10-3285</vendorCode>
@@ -55872,7 +55872,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_29918" available="true">
         <price>1379.71</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>549</quantity_in_stock>
+        <quantity_in_stock>548</quantity_in_stock>
         <name lang="ua">Myo + D-Chiro Inositol - 120 caps</name>
         <name lang="ru">Myo + D-Chiro Inositol - 120 caps</name>
         <vendorCode>DSN_2023-10-4757</vendorCode>
@@ -77750,7 +77750,7 @@ Nutrex Research Outlift Amped Pre-Workout особенно рекомендуе�
       <offer id="DSN_32366" available="true">
         <price>322.79</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>379</quantity_in_stock>
+        <quantity_in_stock>378</quantity_in_stock>
         <name lang="ua">B-50 Complex - 60 tabs</name>
         <name lang="ru">B-50 Complex - 60 tabs</name>
         <vendorCode>DSN_100-73-3329149-20</vendorCode>
