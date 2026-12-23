@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-22 21:08"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2026-12-23 03:50"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -12357,7 +12357,7 @@
       <offer id="DSN_13358" available="true">
         <price>384.54</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1078</quantity_in_stock>
+        <quantity_in_stock>1076</quantity_in_stock>
         <name lang="ua">Boswellia Double Strength 800 mg - 60 Caps</name>
         <name lang="ru">Boswellia Double Strength 800 mg - 60 Caps</name>
         <vendorCode>DSN_100-35-0648434-20</vendorCode>
@@ -14870,10 +14870,50 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
         <old_offer_id>18182</old_offer_id>
         <vendor>Stark Pharm</vendor>
         <categoryId>DSN_1430</categoryId>
-        <picture>https://dsn.ua/content/images/33/stark-pharmcreatine-250g-72061557313682_+35fe300b1a.jpg</picture>
-        <picture>https://dsn.ua/content/images/33/stark-pharmcreatine-250g-63378439705507_+5381d49e52.png</picture>
-        <description lang="ua">&lt;p&gt;Штрихкод: 4820270171326&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Creatine - 250g&lt;/strong&gt; — продукт у порошковій формі. При виборі зручно орієнтуватися на склад, розмір порції та кількість продукту в упаковці. Формат дає змогу відміряти порції відповідно до рекомендацій на етикетці.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Склад та особливості&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Чистий порошок без ароматизаторів та підсолоджувачів робить цей продукт універсальним доповненням до вашого спортивного раціону.&lt;/li&gt;&lt;li&gt;Гідратація м&amp;#x27;язів: Надає м&amp;#x27;язам більш об&amp;#x27;ємного вигляду за рахунок затримки води в клітинах.&lt;/li&gt;&lt;li&gt;100% чистий моногідрат: Не містить зайвих домішок, цукру чи барвників.&lt;/li&gt;&lt;li&gt;Рекомендується вживати разом із вуглеводами.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Спосіб застосування&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Рекомендації: Змішайте одну порцію (5 г — одна мірна ложка) з 200–300 мл води або соку.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Зберігання та застереження&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Зберігати в сухому, прохолодному місці.&lt;/p&gt;</description>
-        <description lang="ru">&lt;p&gt;Штрихкод: 4820270171326&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Creatine - 250g&lt;/strong&gt; — продукт в порошковой форме. При выборе удобно ориентироваться на состав, размер порции и количество продукта в упаковке. Формат позволяет отмерять порции в соответствии с рекомендациями на этикетке.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Состав и особенности&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Чистый порошок без ароматизаторов и подсластителей делает этот продукт универсальным дополнением к вашему спортивному рациону.&lt;/li&gt;&lt;li&gt;Гидpатация мышц: Придает мышцам более объемный вид за счет задержки воды внутри клеток.&lt;/li&gt;&lt;li&gt;100% чистый моногидрат: Не содержит лишних примесей, сахара или красителей.&lt;/li&gt;&lt;li&gt;Рекомендуется употреблять вместе с углеводами.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Способ применения&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Рекомендации: Смешайте одну порцию (5 г — одна мерная ложка) с 200–300 мл воды или сока.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Хранение и меры предосторожности&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Хранить в сухом, прохладном месте.&lt;/p&gt;</description>
+        <picture>https://dsn.ua/content/images/33/stark-pharmcreatine-250g-14366448137750_+e5e4cb26bd.jpg</picture>
+        <picture>https://dsn.ua/content/images/33/stark-pharmcreatine-250g-55506864434667_+d0dd63f3be.jpg</picture>
+        <description lang="ua">&lt;p&gt;Штрихкод: 4820270171326&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Creatine - 250g&lt;/strong&gt; &amp;mdash; продукт у порошковій формі. При виборі зручно орієнтуватися на склад, розмір порції та кількість продукту в упаковці. Формат дає змогу відміряти порції відповідно до рекомендацій на етикетці.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Склад та особливості&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Чистий порошок без ароматизаторів та підсолоджувачів робить цей продукт універсальним доповненням до вашого спортивного раціону.&lt;/li&gt;
+	&lt;li&gt;Гідратація м&amp;#39;язів: Надає м&amp;#39;язам більш об&amp;#39;ємного вигляду за рахунок затримки води в клітинах.&lt;/li&gt;
+	&lt;li&gt;100% чистий моногідрат: Не містить зайвих домішок, цукру чи барвників.&lt;/li&gt;
+	&lt;li&gt;Рекомендується вживати разом із вуглеводами.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Спосіб застосування&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Рекомендації: Змішайте одну порцію (5 г &amp;mdash; одна мірна ложка) з 200&amp;ndash;300 мл води або соку.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Зберігання та застереження&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Зберігати в сухому, прохолодному місці.&lt;/p&gt;
+</description>
+        <description lang="ru">&lt;p&gt;Штрихкод: 4820270171326&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Creatine - 250g&lt;/strong&gt; &amp;mdash; продукт в порошковой форме. При выборе удобно ориентироваться на состав, размер порции и количество продукта в упаковке. Формат позволяет отмерять порции в соответствии с рекомендациями на этикетке.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Состав и особенности&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Чистый порошок без ароматизаторов и подсластителей делает этот продукт универсальным дополнением к вашему спортивному рациону.&lt;/li&gt;
+	&lt;li&gt;Гидpатация мышц: Придает мышцам более объемный вид за счет задержки воды внутри клеток.&lt;/li&gt;
+	&lt;li&gt;100% чистый моногидрат: Не содержит лишних примесей, сахара или красителей.&lt;/li&gt;
+	&lt;li&gt;Рекомендуется употреблять вместе с углеводами.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Способ применения&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Рекомендации: Смешайте одну порцию (5 г &amp;mdash; одна мерная ложка) с 200&amp;ndash;300 мл воды или сока.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Хранение и меры предосторожности&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Хранить в сухом, прохладном месте.&lt;/p&gt;
+</description>
       </offer>
       <offer id="DSN_18241" available="true">
         <price>531.18</price>
@@ -15602,7 +15642,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18330" available="true">
         <price>509.39</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>243</quantity_in_stock>
+        <quantity_in_stock>242</quantity_in_stock>
         <name lang="ua">VIT D-3 10,000 IU - 120 sgels</name>
         <name lang="ru">VIT D-3 10,000 IU - 120 sgels</name>
         <vendorCode>DSN_2022-09-1191</vendorCode>
@@ -19188,7 +19228,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_18132" available="true">
         <price>55.26</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>32</quantity_in_stock>
+        <quantity_in_stock>27</quantity_in_stock>
         <name lang="ua">Protein Cookie - 60g American (Поштучно)</name>
         <name lang="ru">Protein Cookie - 60g American (Поштучно)</name>
         <vendorCode>DSN_2022-09-1024</vendorCode>
@@ -20705,7 +20745,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22062" available="true">
         <price>1107.31</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>249</quantity_in_stock>
+        <quantity_in_stock>248</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate - 180 tabs</name>
         <name lang="ru">Magnesium Glycinate - 180 tabs</name>
         <vendorCode>DSN_2022-10-0414</vendorCode>
@@ -27537,7 +27577,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_24481" available="true">
         <price>1248.50</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>176</quantity_in_stock>
+        <quantity_in_stock>175</quantity_in_stock>
         <name lang="ua">Skin Nails &amp; Hair Advanced MSM - 120 tabs</name>
         <name lang="ru">Skin Nails &amp; Hair Advanced MSM - 120 tabs</name>
         <vendorCode>DSN_2022-10-2419</vendorCode>
@@ -28976,10 +29016,10 @@ Beauty Liquid Collagen поставляется в виде легкого в и
         <description lang="ua">&lt;p&gt;Штрихкод: 733739022141&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lecithin 1200mg - 400 sgels&lt;/strong&gt; — продукт у капсулах. При виборі зручно орієнтуватися на склад, розмір порції та кількість продукту в упаковці. Формат дає змогу відміряти порції відповідно до рекомендацій на етикетці.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Склад та особливості&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Зручна упаковка: 400 гелевих капсул.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Спосіб застосування&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Спосіб застосування: Приймайте по три гелеві капсули щодня під час їжі.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Зберігання та застереження&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Не перевищуйте рекомендовану дозу.&lt;/p&gt;</description>
         <description lang="ru">&lt;p&gt;Штрихкод: 733739022141&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lecithin 1200mg - 400 sgels&lt;/strong&gt; — продукт в капсулах. При выборе удобно ориентироваться на состав, размер порции и количество продукта в упаковке. Формат позволяет отмерять порции в соответствии с рекомендациями на этикетке.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Состав и особенности&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Удобная упаковка: 400 гелевых капсул.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Способ применения&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Способ применения: Принимайте по три гелевые капсулы ежедневно во время еды.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Хранение и меры предосторожности&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Не превышайте рекомендованную дозу.&lt;/p&gt;</description>
       </offer>
-      <offer id="DSN_24677" available="true">
+      <offer id="DSN_24677" available="false">
         <price>587.93</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <name lang="ua">Brewer's Yeast Powder - 454g</name>
         <name lang="ru">Brewer's Yeast Powder - 454g</name>
         <vendorCode>DSN_2022-10-2592</vendorCode>
@@ -36732,7 +36772,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26314" available="true">
         <price>468.07</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>217</quantity_in_stock>
+        <quantity_in_stock>216</quantity_in_stock>
         <name lang="ua">BioActive Folate &amp; Vitamin B12 - 90 vcaps</name>
         <name lang="ru">BioActive Folate &amp; Vitamin B12 - 90 vcaps</name>
         <vendorCode>DSN_2022-10-1920</vendorCode>
@@ -36835,7 +36875,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26324" available="true">
         <price>546.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1230</quantity_in_stock>
+        <quantity_in_stock>1229</quantity_in_stock>
         <name lang="ua">BioActive Complete B-Complex - 60 vcaps</name>
         <name lang="ru">BioActive Complete B-Complex - 60 vcaps</name>
         <vendorCode>DSN_2022-10-1930</vendorCode>
@@ -48011,7 +48051,7 @@ FloraSport 20B &amp;mdash; это смесь четырех пробиотиче
       <offer id="DSN_28763" available="true">
         <price>554.33</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>282</quantity_in_stock>
+        <quantity_in_stock>281</quantity_in_stock>
         <name lang="ua">Vitamin B12 500mcg - 100 tabs</name>
         <name lang="ru">Vitamin B12 500mcg - 100 tabs</name>
         <vendorCode>DSN_2023-10-3704</vendorCode>
@@ -48311,7 +48351,7 @@ FloraSport 20B &amp;mdash; это смесь четырех пробиотиче
       <offer id="DSN_28789" available="true">
         <price>656.03</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>674</quantity_in_stock>
+        <quantity_in_stock>673</quantity_in_stock>
         <name lang="ua">Vitamin D3 (Cholecalciferol) 125 mcg (5,000 IU) - 60 vcaps</name>
         <name lang="ru">Vitamin D3 (Cholecalciferol) 125 mcg (5,000 IU) - 60 vcaps</name>
         <vendorCode>DSN_100-78-7449561-20</vendorCode>
@@ -51482,7 +51522,7 @@ Stark Collagen Hydrolyzed tabs от Stark Pharm рекомендуется ис�
       <offer id="DSN_29341" available="true">
         <price>508.93</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1408</quantity_in_stock>
+        <quantity_in_stock>1407</quantity_in_stock>
         <name lang="ua">Magnesium with Vitamin B6 - 100 tabs</name>
         <name lang="ru">Magnesium with Vitamin B6 - 100 tabs</name>
         <vendorCode>DSN_2023-10-4128</vendorCode>
@@ -55911,7 +55951,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_29920" available="true">
         <price>1103.67</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>343</quantity_in_stock>
+        <quantity_in_stock>342</quantity_in_stock>
         <name lang="ua">Myo-Inositol - 120 caps</name>
         <name lang="ru">Myo-Inositol - 120 caps</name>
         <vendorCode>DSN_2023-10-4759</vendorCode>
@@ -59686,7 +59726,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_30470" available="true">
         <price>1943.12</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>420</quantity_in_stock>
+        <quantity_in_stock>419</quantity_in_stock>
         <name lang="ua">Collagen Peptides Organic Matcha - 288g Green Tea</name>
         <name lang="ru">Collagen Peptides Organic Matcha - 288g Green Tea</name>
         <vendorCode>DSN_2023-10-5542</vendorCode>
@@ -63570,7 +63610,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_31125" available="true">
         <price>1469.60</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>632</quantity_in_stock>
+        <quantity_in_stock>631</quantity_in_stock>
         <name lang="ua">Ultimate Omega-D3 - 60 softgels</name>
         <name lang="ru">Ultimate Omega-D3 - 60 softgels</name>
         <vendorCode>DSN_2023-10-5956</vendorCode>
@@ -75619,7 +75659,7 @@ Nutrex Research Outlift Amped Pre-Workout особенно рекомендуе�
       <offer id="DSN_32256" available="true">
         <price>898.01</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <name lang="ua">Magnesium Citrate 600mg - 225g</name>
         <name lang="ru">Magnesium Citrate 600mg - 225g</name>
         <vendorCode>DSN_2023-10-7038</vendorCode>
@@ -90122,7 +90162,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0975" available="true">
         <price>566.61</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <name lang="ua">Myo-Inositol - 200g</name>
         <name lang="ru">Myo-Inositol - 200g</name>
         <vendorCode>DSN_2024-11-0975</vendorCode>
