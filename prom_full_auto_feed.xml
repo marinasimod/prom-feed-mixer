@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-25 17:59"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2026-12-25 23:36"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -3512,7 +3512,7 @@
       <offer id="DSN_6344" available="true">
         <price>349.13</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>68</quantity_in_stock>
+        <quantity_in_stock>67</quantity_in_stock>
         <name lang="ua">Vitamin D-3 125mcg (5000 IU) Sunvite Mega Potency - 100 tabs</name>
         <name lang="ru">Vitamin D-3 125mcg (5000 IU) Sunvite Mega Potency - 100 tabs</name>
         <vendorCode>DSN_100-99-0283453-20</vendorCode>
@@ -5943,7 +5943,7 @@
       <offer id="DSN_9011" available="true">
         <price>142.56</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>476</quantity_in_stock>
+        <quantity_in_stock>473</quantity_in_stock>
         <name lang="ua">Biotin 5000mcg - 30 caps</name>
         <name lang="ru">Biotin 5000mcg - 30 caps</name>
         <vendorCode>DSN_100-93-5003403-20</vendorCode>
@@ -9529,7 +9529,7 @@
       <offer id="DSN_11385" available="true">
         <price>1167.23</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>32</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <name lang="ua">Anabol Hardcore PM - 60 liquid caps</name>
         <name lang="ru">Anabol Hardcore PM - 60 liquid caps</name>
         <vendorCode>DSN_100-62-3750073-20</vendorCode>
@@ -11623,7 +11623,7 @@
       <offer id="DSN_13290" available="true">
         <price>1944.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>89</quantity_in_stock>
+        <quantity_in_stock>88</quantity_in_stock>
         <name lang="ua">Whey Protein - 1000g Chocolate</name>
         <name lang="ru">Whey Protein - 1000g Chocolate</name>
         <vendorCode>DSN_2022-09-0208</vendorCode>
@@ -11913,7 +11913,7 @@
       <offer id="DSN_13332" available="true">
         <price>324.61</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>416</quantity_in_stock>
+        <quantity_in_stock>415</quantity_in_stock>
         <name lang="ua">Tribulus Fruit 500mg - 90 cap</name>
         <name lang="ru">Tribulus Fruit 500mg - 90 cap</name>
         <vendorCode>DSN_100-73-7061514-20</vendorCode>
@@ -12326,7 +12326,7 @@
       <offer id="DSN_13357" available="true">
         <price>416.32</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>102</quantity_in_stock>
+        <quantity_in_stock>100</quantity_in_stock>
         <name lang="ua">Full Spect Boswellia and Curcumin - 60 Caps</name>
         <name lang="ru">Full Spect Boswellia and Curcumin - 60 Caps</name>
         <vendorCode>DSN_100-37-4856184-20</vendorCode>
@@ -12357,7 +12357,7 @@
       <offer id="DSN_13358" available="true">
         <price>384.54</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1054</quantity_in_stock>
+        <quantity_in_stock>1053</quantity_in_stock>
         <name lang="ua">Boswellia Double Strength 800 mg - 60 Caps</name>
         <name lang="ru">Boswellia Double Strength 800 mg - 60 Caps</name>
         <vendorCode>DSN_100-35-0648434-20</vendorCode>
@@ -12591,7 +12591,7 @@
       <offer id="DSN_13554" available="true">
         <price>884.86</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>412</quantity_in_stock>
+        <quantity_in_stock>411</quantity_in_stock>
         <name lang="ua">Creatine Monohydrate - 500g</name>
         <name lang="ru">Creatine Monohydrate - 500g</name>
         <vendorCode>DSN_100-29-6332084-20</vendorCode>
@@ -14201,7 +14201,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18119" available="true">
         <price>320.72</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>30</quantity_in_stock>
+        <quantity_in_stock>29</quantity_in_stock>
         <name lang="ua">Omega 3 - 90 caps</name>
         <name lang="ru">Omega 3 - 90 caps</name>
         <vendorCode>DSN_2022-09-1017</vendorCode>
@@ -14754,7 +14754,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18171" available="true">
         <price>475.79</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>154</quantity_in_stock>
+        <quantity_in_stock>153</quantity_in_stock>
         <name lang="ua">Alpha Lipoic Acid 100 mg - 120caps</name>
         <name lang="ru">Alpha Lipoic Acid 100 mg - 120caps</name>
         <vendorCode>DSN_100-76-7937499-20</vendorCode>
@@ -17467,7 +17467,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18419" available="true">
         <price>1113.66</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>932</quantity_in_stock>
+        <quantity_in_stock>910</quantity_in_stock>
         <name lang="ua">Chlorophyll Liquid Mint - 16 oz</name>
         <name lang="ru">Chlorophyll Liquid Mint - 16 oz</name>
         <vendorCode>DSN_2022-10-0079</vendorCode>
@@ -18392,7 +18392,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_21744" available="true">
         <price>361.38</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>443</quantity_in_stock>
+        <quantity_in_stock>439</quantity_in_stock>
         <name lang="ua">Sulforaphane from Broccoli Sprout Extract 400 mcg - 60veg caps</name>
         <name lang="ru">Sulforaphane from Broccoli Sprout Extract 400 mcg - 60veg caps</name>
         <vendorCode>DSN_2022-10-0211</vendorCode>
@@ -20361,7 +20361,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_21973" available="true">
         <price>590.13</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <name lang="ua">FIZI Chocolate Bar - 10х45g Coconut Cookie-Almond</name>
         <name lang="ru">FIZI Chocolate Bar - 10х45g Coconut Cookie-Almond</name>
         <vendorCode>DSN_2022-10-0340</vendorCode>
@@ -20745,7 +20745,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22062" available="true">
         <price>1107.31</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>199</quantity_in_stock>
+        <quantity_in_stock>165</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate - 180 tabs</name>
         <name lang="ru">Magnesium Glycinate - 180 tabs</name>
         <vendorCode>DSN_2022-10-0414</vendorCode>
@@ -21053,7 +21053,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22142" available="true">
         <price>689.63</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>488</quantity_in_stock>
+        <quantity_in_stock>487</quantity_in_stock>
         <name lang="ua">VIT D-3 5000 IU - 240 sgels</name>
         <name lang="ru">VIT D-3 5000 IU - 240 sgels</name>
         <vendorCode>DSN_2022-10-0462</vendorCode>
@@ -21282,7 +21282,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22180" available="true">
         <price>760.37</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>23</quantity_in_stock>
+        <quantity_in_stock>22</quantity_in_stock>
         <name lang="ua">Vegan Protein - 500g Vanilla</name>
         <name lang="ru">Vegan Protein - 500g Vanilla</name>
         <vendorCode>DSN_2022-10-0491</vendorCode>
@@ -23443,10 +23443,10 @@ Beauty Liquid Collagen поставляется в виде легкого в и
         <param name="Тип" key="tip" id="201" lang="ua">ГАМК (гамма-аміномасляна кислота)</param>
         <param name="Тип" key="tip" id="201" lang="ru">ГАМК - гамма-аминомасляная кислота</param>
       </offer>
-      <offer id="DSN_22856" available="true">
+      <offer id="DSN_22856" available="false">
         <price>304.69</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>0</quantity_in_stock>
         <name lang="ua">Hyaluronic Acid &amp; MSM 50mg - 60caps</name>
         <name lang="ru">Hyaluronic Acid &amp; MSM 50mg - 60caps</name>
         <vendorCode>DSN_2022-10-0761</vendorCode>
@@ -24532,7 +24532,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23529" available="true">
         <price>430.85</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>2046</quantity_in_stock>
+        <quantity_in_stock>2045</quantity_in_stock>
         <name lang="ua">Stress B Magnesium Glycinate - 60 vcaps</name>
         <name lang="ru">Stress B Magnesium Glycinate - 60 vcaps</name>
         <vendorCode>DSN_2022-10-1013</vendorCode>
@@ -24717,7 +24717,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23538" available="true">
         <price>483.06</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>36</quantity_in_stock>
+        <quantity_in_stock>35</quantity_in_stock>
         <name lang="ua">Magnesium &amp; Potassium Asporotate - 60 vcaps</name>
         <name lang="ru">Magnesium &amp; Potassium Asporotate - 60 vcaps</name>
         <vendorCode>DSN_2022-10-1022</vendorCode>
@@ -24756,7 +24756,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23540" available="true">
         <price>562.05</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1247</quantity_in_stock>
+        <quantity_in_stock>1246</quantity_in_stock>
         <name lang="ua">Vitamin C with Bioflavonoid Concentrate 500mg - 100 vcaps</name>
         <name lang="ru">Vitamin C with Bioflavonoid Concentrate 500mg - 100 vcaps</name>
         <vendorCode>DSN_2022-10-1024</vendorCode>
@@ -24794,7 +24794,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23542" available="true">
         <price>639.23</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>53</quantity_in_stock>
+        <quantity_in_stock>52</quantity_in_stock>
         <name lang="ua">Magnesium 200mg - 100 vcaps</name>
         <name lang="ru">Magnesium 200mg - 100 vcaps</name>
         <vendorCode>DSN_2022-10-1026</vendorCode>
@@ -24988,7 +24988,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_23552" available="true">
         <price>562.51</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>976</quantity_in_stock>
+        <quantity_in_stock>975</quantity_in_stock>
         <name lang="ua">Magnesium Citrate 400mg - 90 vcaps</name>
         <name lang="ru">Magnesium Citrate 400mg - 90 vcaps</name>
         <vendorCode>DSN_2022-10-1036</vendorCode>
@@ -27669,7 +27669,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_24504" available="true">
         <price>1022.86</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>561</quantity_in_stock>
+        <quantity_in_stock>560</quantity_in_stock>
         <name lang="ua">Magnesium Bisglycinate 350 - 160 veg caps</name>
         <name lang="ru">Magnesium Bisglycinate 350 - 160 veg caps</name>
         <vendorCode>DSN_2022-10-2441</vendorCode>
@@ -27819,7 +27819,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_24514" available="true">
         <price>1526.80</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>621</quantity_in_stock>
+        <quantity_in_stock>620</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate 350mg - 240 vcaps</name>
         <name lang="ru">Magnesium Glycinate 350mg - 240 vcaps</name>
         <vendorCode>DSN_2022-10-2451</vendorCode>
@@ -33731,7 +33731,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_25696" available="true">
         <price>1383.79</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>670</quantity_in_stock>
+        <quantity_in_stock>669</quantity_in_stock>
         <name lang="ua">Berberine Glucose Support - 90 sgels</name>
         <name lang="ru">Berberine Glucose Support - 90 sgels</name>
         <vendorCode>DSN_2022-10-1442</vendorCode>
@@ -35939,7 +35939,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26124" available="true">
         <price>997.89</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>96</quantity_in_stock>
+        <quantity_in_stock>95</quantity_in_stock>
         <name lang="ua">Ashwaganda Root Extract 470mg - 60vcaps</name>
         <name lang="ru">Ashwaganda Root Extract 470mg - 60vcaps</name>
         <vendorCode>DSN_2022-10-1793</vendorCode>
@@ -36038,7 +36038,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26129" available="true">
         <price>865.32</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1888</quantity_in_stock>
+        <quantity_in_stock>1887</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate 350mg - 120 vcaps</name>
         <name lang="ru">Magnesium Glycinate 350mg - 120 vcaps</name>
         <vendorCode>DSN_2022-10-1798</vendorCode>
@@ -36772,7 +36772,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26314" available="true">
         <price>468.07</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>180</quantity_in_stock>
+        <quantity_in_stock>179</quantity_in_stock>
         <name lang="ua">BioActive Folate &amp; Vitamin B12 - 90 vcaps</name>
         <name lang="ru">BioActive Folate &amp; Vitamin B12 - 90 vcaps</name>
         <vendorCode>DSN_2022-10-1920</vendorCode>
@@ -36875,7 +36875,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26324" available="true">
         <price>546.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>654</quantity_in_stock>
+        <quantity_in_stock>653</quantity_in_stock>
         <name lang="ua">BioActive Complete B-Complex - 60 vcaps</name>
         <name lang="ru">BioActive Complete B-Complex - 60 vcaps</name>
         <vendorCode>DSN_2022-10-1930</vendorCode>
@@ -37657,7 +37657,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26481" available="true">
         <price>1770.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <name lang="ua">Matrix - 900g Strawberry Yogurt</name>
         <name lang="ru">Matrix - 900g Strawberry Yogurt</name>
         <vendorCode>DSN_2023-10-2058</vendorCode>
@@ -38294,7 +38294,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26593" available="true">
         <price>562.51</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>205</quantity_in_stock>
+        <quantity_in_stock>204</quantity_in_stock>
         <name lang="ua">Hair Nutrients - 60 vcaps</name>
         <name lang="ru">Hair Nutrients - 60 vcaps</name>
         <vendorCode>DSN_2023-10-2134</vendorCode>
@@ -38310,7 +38310,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26595" available="true">
         <price>610.63</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <name lang="ua">L-Lysine with Beta Glucan 1000mg - 60 vcaps</name>
         <name lang="ru">L-Lysine with Beta Glucan 1000mg - 60 vcaps</name>
         <vendorCode>DSN_2023-10-2136</vendorCode>
@@ -39553,7 +39553,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26850" available="true">
         <price>434.93</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1158</quantity_in_stock>
+        <quantity_in_stock>1157</quantity_in_stock>
         <name lang="ua">Ultra-Mag Magnesium Complex - 60 tabs</name>
         <name lang="ru">Ultra-Mag Magnesium Complex - 60 tabs</name>
         <vendorCode>DSN_2023-10-2353</vendorCode>
@@ -40379,7 +40379,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_26901" available="true">
         <price>1273.02</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <name lang="ua">Super Rhodiola Root Extract 500mg - 60 vcaps</name>
         <name lang="ru">Super Rhodiola Root Extract 500mg - 60 vcaps</name>
         <vendorCode>DSN_2023-10-2405</vendorCode>
@@ -45204,7 +45204,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_28193" available="true">
         <price>746.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>744</quantity_in_stock>
+        <quantity_in_stock>743</quantity_in_stock>
         <name lang="ua">Cordyceps Mushroom 1000 mg - 60 vegcaps</name>
         <name lang="ru">Cordyceps Mushroom 1000 mg - 60 vegcaps</name>
         <vendorCode>DSN_2023-10-3327</vendorCode>
@@ -45379,7 +45379,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_28257" available="true">
         <price>260.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>47</quantity_in_stock>
+        <quantity_in_stock>46</quantity_in_stock>
         <name lang="ua">Shaker Premium - 500ml Gray</name>
         <name lang="ru">Shaker Premium - 500ml Gray</name>
         <vendorCode>DSN_2023-10-3391</vendorCode>
@@ -48234,7 +48234,7 @@ FloraSport 20B &amp;mdash; это смесь четырех пробиотиче
       <offer id="DSN_28777" available="true">
         <price>473.07</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>263</quantity_in_stock>
+        <quantity_in_stock>262</quantity_in_stock>
         <name lang="ua">Vitamin C (Liquid) - 118 ml Orange</name>
         <name lang="ru">Vitamin C (Liquid) - 118 ml Orange</name>
         <vendorCode>DSN_2023-10-3718</vendorCode>
@@ -49924,7 +49924,7 @@ Stark Collagen Hydrolyzed tabs от Stark Pharm рекомендуется ис�
       <offer id="DSN_29007" available="true">
         <price>204.75</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>482</quantity_in_stock>
+        <quantity_in_stock>481</quantity_in_stock>
         <name lang="ua">Hair Follicle Stimulator - 59 ml</name>
         <name lang="ru">Hair Follicle Stimulator - 59 ml</name>
         <vendorCode>DSN_2023-10-3887</vendorCode>
@@ -52498,7 +52498,7 @@ Stark Collagen Hydrolyzed tabs от Stark Pharm рекомендуется ис�
       <offer id="DSN_29536" available="true">
         <price>1257.58</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <name lang="ua">L-Citrulline 500 mg - 120 caps</name>
         <name lang="ru">L-Citrulline 500 mg - 120 caps</name>
         <vendorCode>DSN_2023-10-4323</vendorCode>
@@ -52811,7 +52811,7 @@ Cococaramel не содержит добавленного сахара в со�
       <offer id="DSN_29586" available="true">
         <price>746.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>2225</quantity_in_stock>
+        <quantity_in_stock>2222</quantity_in_stock>
         <name lang="ua">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <name lang="ru">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <vendorCode>DSN_2023-10-4390</vendorCode>
@@ -55989,7 +55989,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_29920" available="true">
         <price>1103.67</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>211</quantity_in_stock>
+        <quantity_in_stock>173</quantity_in_stock>
         <name lang="ua">Myo-Inositol - 120 caps</name>
         <name lang="ru">Myo-Inositol - 120 caps</name>
         <vendorCode>DSN_2023-10-4759</vendorCode>
@@ -59764,7 +59764,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_30470" available="true">
         <price>1943.12</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>403</quantity_in_stock>
+        <quantity_in_stock>402</quantity_in_stock>
         <name lang="ua">Collagen Peptides Organic Matcha - 288g Green Tea</name>
         <name lang="ru">Collagen Peptides Organic Matcha - 288g Green Tea</name>
         <vendorCode>DSN_2023-10-5542</vendorCode>
@@ -63066,7 +63066,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_30982" available="true">
         <price>494.86</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>85</quantity_in_stock>
+        <quantity_in_stock>84</quantity_in_stock>
         <name lang="ua">Alpha Lipoic Acid 600mg - 30 caps</name>
         <name lang="ru">Alpha Lipoic Acid 600mg - 30 caps</name>
         <vendorCode>DSN_2023-10-5894</vendorCode>
@@ -81845,7 +81845,7 @@ Nutrex Research Outlift Amped Pre-Workout особенно рекомендуе�
       <offer id="DSN_32881" available="true">
         <price>662.83</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <name lang="ua">Bilberry Extract 320mg - 60 caps</name>
         <name lang="ru">Bilberry Extract 320mg - 60 caps</name>
         <vendorCode>DSN_2023-10-7455</vendorCode>
@@ -88629,7 +88629,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0627" available="true">
         <price>621.98</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1257</quantity_in_stock>
+        <quantity_in_stock>1256</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate - 90 tabs</name>
         <name lang="ru">Magnesium Glycinate - 90 tabs</name>
         <vendorCode>DSN_2024-11-0627</vendorCode>
@@ -97670,7 +97670,7 @@ Jarrow Formulas&amp;reg; MK-7 естественным образом произ
       <offer id="DSN_2024-11-1425" available="true">
         <price>746.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1869</quantity_in_stock>
+        <quantity_in_stock>1868</quantity_in_stock>
         <name lang="ua">Lion's Mane Mushroom 1000 mg - 60 vegcaps (До 05.27)</name>
         <name lang="ru">Lion's Mane Mushroom 1000 mg - 60 vegcaps (До 05.27)</name>
         <vendorCode>DSN_2024-11-1425</vendorCode>
