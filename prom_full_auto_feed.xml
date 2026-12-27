@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-26 23:11"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2026-12-27 03:05"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -15690,7 +15690,7 @@ Stark IBCAA Powder &amp;ndash; лучшая добавка из представ
       <offer id="DSN_18332" available="true">
         <price>887.12</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>31</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <name lang="ua">MEGA D-3 &amp; MK-7 - 60 vcaps</name>
         <name lang="ru">MEGA D-3 &amp; MK-7 - 60 vcaps</name>
         <vendorCode>DSN_2022-09-1193</vendorCode>
@@ -22011,7 +22011,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22457" available="true">
         <price>427.67</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>379</quantity_in_stock>
+        <quantity_in_stock>378</quantity_in_stock>
         <name lang="ua">Wild Yam - 100 vcaps</name>
         <name lang="ru">Wild Yam - 100 vcaps</name>
         <vendorCode>DSN_2022-10-0609</vendorCode>
@@ -48051,7 +48051,7 @@ FloraSport 20B &amp;mdash; это смесь четырех пробиотиче
       <offer id="DSN_28763" available="true">
         <price>554.33</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>275</quantity_in_stock>
+        <quantity_in_stock>274</quantity_in_stock>
         <name lang="ua">Vitamin B12 500mcg - 100 tabs</name>
         <name lang="ru">Vitamin B12 500mcg - 100 tabs</name>
         <vendorCode>DSN_2023-10-3704</vendorCode>
@@ -52811,7 +52811,7 @@ Cococaramel не содержит добавленного сахара в со�
       <offer id="DSN_29586" available="true">
         <price>746.00</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>2205</quantity_in_stock>
+        <quantity_in_stock>2201</quantity_in_stock>
         <name lang="ua">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <name lang="ru">4Mushroom Complex 1000 mg - 60 vegcaps</name>
         <vendorCode>DSN_2023-10-4390</vendorCode>
@@ -60238,7 +60238,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_30514" available="true">
         <price>935.24</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>653</quantity_in_stock>
+        <quantity_in_stock>652</quantity_in_stock>
         <name lang="ua">Methyl B-12 &amp; Methyl Folate - 100 tabs</name>
         <name lang="ru">Methyl B-12 &amp; Methyl Folate - 100 tabs</name>
         <vendorCode>DSN_2023-10-5585</vendorCode>
@@ -60394,7 +60394,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_30522" available="true">
         <price>514.38</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>73</quantity_in_stock>
+        <quantity_in_stock>71</quantity_in_stock>
         <name lang="ua">Methyl Folate - 60 vcaps</name>
         <name lang="ru">Methyl Folate - 60 vcaps</name>
         <vendorCode>DSN_2023-10-5593</vendorCode>
