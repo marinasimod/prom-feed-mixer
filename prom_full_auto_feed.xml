@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-31 19:09"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
+<yml_catalog date="2027-01-01 00:59"><shop><categories><category id="DSN_1536">Winter Sale❄️</category>
       <category id="DSN_1110">Бренди</category>
       <category id="DSN_1313" parentId="DSN_1110">Mind Shi🔥</category>
       <category id="DSN_1070" parentId="DSN_1110">Allnutrition</category>
@@ -5050,7 +5050,7 @@
       <offer id="DSN_8036" available="true">
         <price>503.23</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>303</quantity_in_stock>
+        <quantity_in_stock>302</quantity_in_stock>
         <name lang="ua">GABA 500 mg - 100 caps</name>
         <name lang="ru">GABA 500 mg - 100 caps</name>
         <vendorCode>DSN_100-60-6564189-20</vendorCode>
@@ -6412,7 +6412,7 @@
       <offer id="DSN_9157" available="true">
         <price>169.26</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>31</quantity_in_stock>
+        <quantity_in_stock>30</quantity_in_stock>
         <name lang="ua">Vitamin C Rose Hips 1000mg - 30caps</name>
         <name lang="ru">Vitamin C Rose Hips 1000mg - 30caps</name>
         <vendorCode>DSN_100-26-2567087-20</vendorCode>
@@ -6682,7 +6682,7 @@
       <offer id="DSN_9216" available="true">
         <price>222.95</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1567</quantity_in_stock>
+        <quantity_in_stock>1566</quantity_in_stock>
         <name lang="ua">Chromium Picolinate 200mg - 100caps</name>
         <name lang="ru">Chromium Picolinate 200mg - 100caps</name>
         <vendorCode>DSN_100-96-0574776-20</vendorCode>
@@ -12202,7 +12202,7 @@
       <offer id="DSN_13349" available="true">
         <price>208.85</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>144</quantity_in_stock>
+        <quantity_in_stock>143</quantity_in_stock>
         <name lang="ua">Vitamin B12 500 mcg - 100 Caps</name>
         <name lang="ru">Vitamin B12 500 mcg - 100 Caps</name>
         <vendorCode>DSN_100-48-9928787-20</vendorCode>
@@ -23570,7 +23570,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_22916" available="true">
         <price>315.77</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>523</quantity_in_stock>
+        <quantity_in_stock>522</quantity_in_stock>
         <name lang="ua">Water Pills - 120tabs</name>
         <name lang="ru">Water Pills - 120tabs</name>
         <vendorCode>DSN_100-76-1776106-20</vendorCode>
@@ -32217,7 +32217,7 @@ Beauty Liquid Collagen поставляется в виде легкого в и
       <offer id="DSN_25602" available="true">
         <price>1321.78</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>685</quantity_in_stock>
+        <quantity_in_stock>684</quantity_in_stock>
         <name lang="ua">Spirulina 1000mg - 240 tabs</name>
         <name lang="ru">Spirulina 1000mg - 240 tabs</name>
         <vendorCode>DSN_2022-10-1348</vendorCode>
@@ -51544,7 +51544,7 @@ Stark Collagen Hydrolyzed tabs от Stark Pharm рекомендуется ис�
       <offer id="DSN_29341" available="true">
         <price>510.06</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1360</quantity_in_stock>
+        <quantity_in_stock>1359</quantity_in_stock>
         <name lang="ua">Magnesium with Vitamin B6 - 100 tabs</name>
         <name lang="ru">Magnesium with Vitamin B6 - 100 tabs</name>
         <vendorCode>DSN_2023-10-4128</vendorCode>
@@ -55230,7 +55230,7 @@ BCAA Big 6 &amp;ndash; это усовершенствованная спорт�
       <offer id="DSN_29793" available="true">
         <price>477.75</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>278</quantity_in_stock>
+        <quantity_in_stock>277</quantity_in_stock>
         <name lang="ua">Vitamin D-3 2000 IU - 100 caps</name>
         <name lang="ru">Vitamin D-3 2000 IU - 100 caps</name>
         <vendorCode>DSN_2023-10-4630</vendorCode>
@@ -75947,7 +75947,7 @@ Nutrex Research Outlift Amped Pre-Workout особенно рекомендуе�
       <offer id="DSN_32262" available="true">
         <price>647.47</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>246</quantity_in_stock>
+        <quantity_in_stock>245</quantity_in_stock>
         <name lang="ua">Calcium Magnesium Zinc +D3 - 250 tabs</name>
         <name lang="ru">Calcium Magnesium Zinc +D3 - 250 tabs</name>
         <vendorCode>DSN_2023-10-7044</vendorCode>
@@ -87490,7 +87490,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0496" available="true">
         <price>63.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>21</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <name lang="ua">Cake Bar - 60g Apple Pie</name>
         <name lang="ru">Cake Bar - 60g Apple Pie</name>
         <vendorCode>DSN_2024-11-0496</vendorCode>
@@ -87504,7 +87504,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0497" available="true">
         <price>63.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>13</quantity_in_stock>
+        <quantity_in_stock>12</quantity_in_stock>
         <name lang="ua">Cake Bar - 60g Banana</name>
         <name lang="ru">Cake Bar - 60g Banana</name>
         <vendorCode>DSN_2024-11-0497</vendorCode>
@@ -87518,7 +87518,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0498" available="true">
         <price>63.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <name lang="ua">Cake Bar - 60g Cheesecake</name>
         <name lang="ru">Cake Bar - 60g Cheesecake</name>
         <vendorCode>DSN_2024-11-0498</vendorCode>
@@ -87532,7 +87532,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0499" available="true">
         <price>63.16</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>14</quantity_in_stock>
+        <quantity_in_stock>13</quantity_in_stock>
         <name lang="ua">Cake Bar - 60g Lemon Pie</name>
         <name lang="ru">Cake Bar - 60g Lemon Pie</name>
         <vendorCode>DSN_2024-11-0499</vendorCode>
@@ -88744,7 +88744,7 @@ BCAA MAX SUPPORT в версии INSTANT обеспечивает еще луч�
       <offer id="DSN_2024-11-0627" available="true">
         <price>623.35</price>
         <currencyId>UAH</currencyId>
-        <quantity_in_stock>1221</quantity_in_stock>
+        <quantity_in_stock>1220</quantity_in_stock>
         <name lang="ua">Magnesium Glycinate - 90 tabs</name>
         <name lang="ru">Magnesium Glycinate - 90 tabs</name>
         <vendorCode>DSN_2024-11-0627</vendorCode>
